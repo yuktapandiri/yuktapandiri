@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yukta Pandiri | Cornell Dyson, Investment Banking Internship Search</title>
+<meta name="description" content="Yukta Pandiri, Applied Economics and Management student at Cornell Dyson, seeking an investment banking internship.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f0e17'/%3E%3Ctext x='32' y='43' font-size='32' text-anchor='middle' font-family='Georgia,serif' fill='%23f25f4c'%3EYP%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0f0e17; --panel:#17162299; --panel-solid:#171622;
+  --coral:#f25f4c; --pink:#e53170; --amber:#ff8906;
+  --text:#f4f2fa; --muted:#a9a8bd; --line:#2a2838;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.65 var(--sans);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(15,14,23,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+.brand{font:700 1.15rem var(--serif);text-decoration:none;color:var(--text);flex:none}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -8px}
+.links::-webkit-scrollbar{display:none}
+.links a{padding:8px 12px;font-size:.9rem;color:var(--muted);text-decoration:none;border-radius:999px;white-space:nowrap;transition:color .2s}
+.links a:hover,.links a.on{color:var(--text)}
+.links a.on{box-shadow:inset 0 -2px 0 var(--coral);border-radius:0}
+
+/* hero */
+.hero{padding:48px 0 64px}
+.hero .wrap{display:grid;gap:36px;grid-template-columns:1fr;align-items:center}
+.photo{position:relative;width:min(280px,72vw);aspect-ratio:5/6}
+.photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;background:linear-gradient(135deg,var(--coral),var(--pink));border-radius:20px}
+.photo img,.photo .ph{position:relative;width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:20px;display:block;background:var(--panel-solid)}
+.ph{display:none;place-items:center;font:700 4rem var(--serif);color:var(--coral)}
+h1{font:700 clamp(2.6rem,9vw,4.8rem)/1.02 var(--serif);margin:0 0 14px;letter-spacing:-.02em}
+.title{font-size:1.15rem;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--coral);transition:transform .15s,background .2s}
+.btn.fill{background:var(--coral);color:#0f0e17}
+.btn.fill:hover{background:var(--amber);border-color:var(--amber)}
+.btn.line:hover{background:var(--coral);color:#0f0e17}
+
+/* sections */
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(1.7rem,5vw,2.3rem)/1.15 var(--serif);margin:0 0 28px}
+#about p{max-width:62ch;font-size:1.08rem;margin:0 0 14px}
+#about p:last-child{margin:0}
+
+/* experience timeline */
+.tl{list-style:none;margin:0;padding:0 0 0 26px;position:relative}
+.tl::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--coral),var(--pink))}
+.tl li{position:relative;padding-bottom:34px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-26px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--coral)}
+.tl h3{font:700 1.2rem/1.3 var(--serif);margin:0}
+.role{color:var(--text);margin:0}
+.date{color:var(--amber);font-size:.9rem;font-weight:600;margin:2px 0 8px}
+.tl ul{margin:0;padding-left:18px;color:var(--muted);max-width:68ch}
+.tl ul li{padding:0 0 6px;position:static}
+.tl ul li::before{display:none}
+.tl ul li::marker{color:var(--pink)}
+
+/* education */
+.edu{background:var(--panel-solid);border:1px solid var(--line);border-left:4px solid var(--pink);border-radius:12px;padding:22px 22px}
+.edu h3{font:700 1.3rem/1.3 var(--serif);margin:0 0 2px}
+.edu p{margin:0 0 4px}
+.edu .muted{color:var(--muted)}
+
+/* skills */
+.group{margin:0 0 26px}
+.group:last-child{margin:0}
+.group h3{font-size:1rem;margin:0 0 10px;color:var(--muted);font-weight:600}
+.tags{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;list-style:none;margin:0;padding:0}
+.tags li{padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel-solid);font-size:.92rem;text-align:center}
+.tags.c li{border-color:rgba(242,95,76,.55)}
+.tags.t li{border-color:rgba(255,137,6,.55)}
+.tags.a li{border-color:rgba(229,49,112,.55)}
+
+/* contact */
+#contact p{max-width:56ch;margin:0 0 24px}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+@media(min-width:760px){
+  .hero{padding:80px 0 96px}
+  .hero .wrap{grid-template-columns:1.4fr 1fr}
+  .photo{order:2;justify-self:end;width:min(340px,100%)}
+  .links a{padding:8px 14px}
+  section{padding:80px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Yukta Pandiri</a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Yukta Pandiri</h1>
+      <p class="title">Applied Economics and Management student, Cornell University</p>
+      <p class="sub">Seeking an investment banking internship</p>
+      <div class="btns">
+        <a class="btn fill" href="resume.pdf" target="_blank" rel="noopener">View resume</a>
+        <a class="btn line" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="profile.jpg" alt="Portrait of Yukta Pandiri" width="1298" height="1526" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <div class="ph" role="img" aria-label="Photo placeholder">YP</div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>I’m a first-year student at Cornell’s Dyson School of Applied Economics and Management, building a path into investment banking.</p>
+    <p>I’ve done finance and business work in consulting, Walmart Global Tech and four university research labs, and I grew my high school Investing Club from 18 to 90 members as its president.</p>
+    <p>I’m looking for an investment banking internship where I can learn quickly and take on real responsibility.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="tl">
+      <li>
+        <h3>Remedy Consulting</h3>
+        <p class="role">Intern</p><p class="date">Mar 2026 – Oct 2026</p>
+        <ul>
+          <li>Assisted with 2 contract consulting presentations, updated 3 event attendee lists, and moved 100+ rows of data into HubSpot.</li>
+          <li>Analyzed 10+ competitors, 100+ events and Google Ads inefficiencies, and edited bimonthly podcast episodes.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>building-U</h3>
+        <p class="role">Board of Directors, Team Lead, Project Management Team</p><p class="date">Nov 2022 – present</p>
+        <ul>
+          <li>Represent 280+ members, manage Google Ads and Analytics, lead meetings, and create weekly reports.</li>
+          <li>Oversee a $350,000+ budget, driving 740K+ impressions, 50K+ clicks and a 6.76% CTR across 200+ countries.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Sam’s Club</h3>
+        <p class="role">Intern</p><p class="date">Jun 2025 – Aug 2025</p>
+        <ul>
+          <li>Cross-trained with teams from 8 areas, including frontline operations, pickup and delivery, and inventory management.</li>
+          <li>Helped raise donations, organized products, and identified operational weaknesses.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Walmart Global Tech</h3>
+        <p class="role">Industry Engagement Extern</p><p class="date">Jan 2025 – May 2025</p>
+        <ul>
+          <li>Analyzed Argus and Power BI data to present ROI recommendations, with visuals, to 7 Walmart leaders.</li>
+          <li>Analyzed annual events to evaluate performance and joined monthly leadership workshops.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Ignite Professional Studies</h3>
+        <p class="role">Global Business Analyst</p><p class="date">Aug 2024 – May 2025</p>
+        <ul>
+          <li>Built organizational solutions for Fortune 500 companies and start-ups at national and international levels.</li>
+          <li>Developed 4 investment portfolios for Edward Jones, a Gen Z customer acquisition report for Grand Savings Bank, and a Toshiba strategy using 10K rows of defect data.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Next Step Business</h3>
+        <p class="role">President</p><p class="date">Mar 2024 – May 2026</p>
+        <ul>
+          <li>Led 20+ high school students across 5 teams and systematized operations.</li>
+          <li>Oversaw monthly library workshops, weekly Instagram posts, monthly newsletters, 10 YouTube videos and 20 articles.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>University of Wisconsin-Madison</h3>
+        <p class="role">Business Research Assistant</p><p class="date">Jan 2024 – Sep 2024</p>
+        <ul>
+          <li>Edited unpublished work and analyzed doctorate-level papers on education, leadership and the American Dream.</li>
+          <li>Identified 108 GoFundMe pages, 55+ high schools and 165+ research papers for literature reviews.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Indiana University</h3>
+        <p class="role">Business Research Assistant</p><p class="date">Jan 2024 – Sep 2024</p>
+        <ul>
+          <li>Assisted with 2 research papers on awe, leadership hierarchy strategies and political ideology.</li>
+          <li>Analyzed 160+ studies for a literature review and organized findings into 10+ categories.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Texas A&amp;M University</h3>
+        <p class="role">Business Research Assistant</p><p class="date">Jan 2023 – May 2023</p>
+        <ul>
+          <li>Researched how budgets affect consumer behavior, financial risk-taking and income forecasting.</li>
+          <li>Documented and evaluated 100+ studies for weekly meetings and summarized the patterns in a report.</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="edu">
+      <h3>Cornell University</h3>
+      <p>The Charles H. Dyson School of Applied Economics and Management</p>
+      <p class="muted">Bachelor of Science in Applied Economics and Management, Aug 2026 – May 2030</p>
+      <p class="muted">Relevant courses: Spreadsheet Modeling for Management and Economics, Microeconomics, Business Management and Organization</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="group">
+      <h3>Certifications (17 total)</h3>
+      <ul class="tags c">
+        <li>Microsoft Excel</li><li>Microsoft PowerPoint</li><li>Microsoft Word</li><li>Webflow</li>
+        <li>HubSpot Digital Advertising</li><li>HubSpot Email Marketing</li><li>HubSpot Sales</li><li>HubSpot SEO</li>
+      </ul>
+    </div>
+    <div class="group">
+      <h3>Tools</h3>
+      <ul class="tags t">
+        <li>Power BI</li><li>Argus</li><li>Google Ads</li><li>Google Analytics</li><li>HubSpot</li>
+      </ul>
+    </div>
+    <div class="group">
+      <h3>Awards</h3>
+      <ul class="tags a">
+        <li>Coca-Cola Scholar Semifinalist</li><li>U.S. Presidential Scholar Semifinalist</li><li>National Merit Commended Scholar</li><li>Applegate Scholarship International Finalist</li><li>DECA State Presidential Nominee</li><li>Speech &amp; Debate Academic All American</li><li>Diamond Awards Semifinalist</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>I’m happy to talk about internship opportunities. Email is the fastest way to reach me.</p>
+    <div class="btns">
+      <a class="btn fill" href="mailto:yp526@cornell.edu">yp526@cornell.edu</a>
+      <a class="btn line" href="https://www.linkedin.com/in/yuktapandiri" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Yukta Pandiri</div></footer>
+
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.links a'));
+  if(!('IntersectionObserver' in window))return;
+  var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){links.forEach(function(a){a.classList.remove('on')});map[e.target.id].classList.add('on')}
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+})();
+</script>
+</body>
+</html>
